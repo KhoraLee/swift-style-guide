@@ -246,12 +246,12 @@ Apple Developer Academy의 개발자들이 따르고 있는 스위프트 스타�
                 func tableView(
                     _ tableView: UITableView,
                     willDisplayCell cell: Cell,
-                    cellForRowAt indexPath: IndexPath)
+                    cellForRowAt indexPath: IndexPath
                 )
                 func tableView(
                     _ tableView: UITableView,
-                    numberOfRowsInSection section: Int) -> Int
-                )
+                    numberOfRowsInSection section: Int
+                ) -> Int
             }
         ```
     - **Bad ❌**
