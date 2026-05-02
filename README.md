@@ -518,7 +518,7 @@ Apple Developer Academy의 개발자들이 따르고 있는 스위프트 스타�
     - **Good ✅**
       ```swift
       class ExampleClass {
-          weak var example: ExmapleClass? = nil
+          weak var example: ExampleClass? = nil
           
           init(){
               print("init class")
