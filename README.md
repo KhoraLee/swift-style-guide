@@ -7,9 +7,6 @@ Apple Developer Academy의 개발자들이 따르고 있는 스위프트 스타�
 
 기여를 하고싶으신 분들을 위한 가이드는 [컨트리뷰션 가이드라인](./.github/CONTRIBUTING.md)을 참고해주세요.
 
-
-
-
 ## 목차
 
 1. [네이밍](#네이밍)
@@ -36,7 +33,6 @@ Apple Developer Academy의 개발자들이 따르고 있는 스위프트 스타�
 11. [파일관리](#파일관리)
 12. [SwiftUI](#SwiftUI)
     1. [View 선언 방법](#View-선언-방법)
-
 
 ## 네이밍
 ### 변수
@@ -445,8 +441,7 @@ Apple Developer Academy의 개발자들이 따르고 있는 스위프트 스타�
         // failure closure
     })
     ```
-  </details>  
-
+  </details>
 
 ## 타입
 ### 타입 추론
