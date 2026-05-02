@@ -290,7 +290,7 @@ Apple Developer Academy의 개발자들이 따르고 있는 스위프트 스타�
     /// - Parameter ID: user ID
     /// - Parameter name: user fullname
     /// - Returns: user age
-    func readData(ID: Int, name: String) {
+    func readData(ID: Int, name: String) -> Int {
         var age: Int
         // code to read data...
         return age
