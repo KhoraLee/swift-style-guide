@@ -405,7 +405,7 @@ Apple Developer Academy의 개발자들이 따르고 있는 스위프트 스타�
   
   - **Bad ❌**
     ```swift
-    someFunctionThatTakesAClosure(closure: { (arguInt: Int) -> Void)
+    someFunctionThatTakesAClosure(closure: { (arguInt: Int) -> Void in
         // function body goes here
     })
     ```
