@@ -130,15 +130,15 @@ Apple Developer Academy의 개발자들이 따르고 있는 스위프트 스타�
     - **Good ✅**
       ```swift
       enum Result {
-        case .success
-        case .failure
+        case success
+        case failure
       }
       ```
   - **Bad ❌**
       ```swift
       enum result {
-        case .Success
-        case .Failure
+        case Success
+        case Failure
       }
       ```
      </details>
