@@ -390,7 +390,7 @@ Apple Developer Academy의 개발자들이 따르고 있는 스위프트 스타�
   <summary>예제코드</summary>
 
   - **Function**
-    ```
+    ```swift
     func someFunctionThatTakesAClosure(closure: (Int) -> Void) {
           // function body goes here
     }
